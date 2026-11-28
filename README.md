@@ -60,3 +60,15 @@
 <img width="1367" height="518" alt="Regressão linear - Estudos" src="https://github.com/user-attachments/assets/bb2d1447-e8ca-406a-81d2-b9e815c047b1" />
 
 <img width="1294" height="561" alt="WhatsApp Image 2026-11-20 at 14 09 15" src="https://github.com/user-attachments/assets/7ed14f03-fc13-4b64-b147-2f2772e081bc" />
+
+## 𝙲𝙴𝚁𝚃𝙸𝙵𝙸𝙲𝙰𝙳𝙾 𝙳𝙴 𝙲𝙾𝙽𝙲𝙻𝚄𝚂𝙰̃𝙾 𝙳𝙴 𝙲𝚄𝚁𝚂𝙾. 
+
+𝙲𝚎𝚛𝚝𝚒𝚏𝚒𝚌𝚊𝚍𝚘 𝚍𝚎 𝚌𝚘𝚗𝚌𝚕𝚞𝚜𝚊̃𝚘 𝚍𝚘 𝚌𝚞𝚛𝚜𝚘 𝚜𝚘𝚋𝚛𝚎 𝙿𝚘𝚠𝚎𝚛 𝙱𝚒 𝚗𝚊 𝚙𝚕𝚊𝚝𝚊𝚏𝚘𝚛𝚖𝚊 𝙴𝚅𝙶. 
+
+<img width="1120" height="791" alt="Captura de tela 2026-11-27 220337" src="https://github.com/user-attachments/assets/9834880f-56e6-4785-975c-b8dca1904ec4" />
+
+
+
+
+
+
