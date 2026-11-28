@@ -27,7 +27,7 @@
 
 <img width="1434" height="803" alt="Captura de tela 2026-09-17 211435" src="https://github.com/user-attachments/assets/14a2bf24-bd9f-44a3-93f3-df04c690d862" />
 
-## 𝙿𝚘𝚠𝚎𝚛 𝙱𝚒
+## 𝙿𝚘𝚠𝚎𝚛 𝙱𝚒 - expectativa de vida
 
 𝙾 𝚍𝚊𝚜𝚑𝚋𝚘𝚊𝚛𝚍 𝚊𝚙𝚛𝚎𝚜𝚎𝚗𝚝𝚊 𝚍𝚊𝚍𝚘𝚜 𝚜𝚘𝚋𝚛𝚎 𝚊 𝚎𝚡𝚙𝚎𝚌𝚝𝚊𝚝𝚒𝚟𝚊 𝚍𝚎 𝚟𝚒𝚍𝚊, 𝚌𝚘𝚖 𝚞𝚖𝚊 𝚖𝚎́𝚍𝚒𝚊 𝚐𝚎𝚛𝚊𝚕 𝚍𝚎 𝟼𝟷,𝟿𝟺 𝚊𝚗𝚘𝚜.
 
